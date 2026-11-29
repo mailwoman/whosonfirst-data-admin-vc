@@ -9,6 +9,18 @@
     "geom:bbox":"-61.12926,13.27179,-61.12926,13.27179",
     "geom:latitude":13.27179,
     "geom:longitude":-61.12926,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Reading",
+    "gn:country_code":"VC",
+    "gn:dem":86,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12535737,
+    "gn:latitude":13.27179,
+    "gn:longitude":-61.12926,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Reading",
+    "gn:timezone":"America/St_Vincent",
     "iso:country":"VC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680433 (Charlotte), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12535737: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12535737"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060427,
-    "wof:lastmodified":1795735121,
+    "wof:lastmodified":1795933237,
     "wof:name":"Reading",
     "wof:parent_id":85680433,
     "wof:placetype":"locality",

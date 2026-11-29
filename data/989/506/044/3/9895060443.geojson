@@ -9,6 +9,18 @@
     "geom:bbox":"-61.24613,13.25241,-61.24613,13.25241",
     "geom:latitude":13.25241,
     "geom:longitude":-61.24613,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Gordon Yard",
+    "gn:country_code":"VC",
+    "gn:dem":157,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12535766,
+    "gn:latitude":13.25241,
+    "gn:longitude":-61.24613,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Gordon Yard",
+    "gn:timezone":"America/St_Vincent",
     "iso:country":"VC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680457 (Saint Patrick), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12535766: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12535766"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060443,
-    "wof:lastmodified":1795735121,
+    "wof:lastmodified":1795933237,
     "wof:name":"Gordon Yard",
     "wof:parent_id":85680457,
     "wof:placetype":"locality",

@@ -9,7 +9,19 @@
     "geom:bbox":"-61.23118,13.20089,-61.23118,13.20089",
     "geom:latitude":13.20089,
     "geom:longitude":-61.23118,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Retreat",
+    "gn:country_code":"VC",
+    "gn:dem":150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13526723,
+    "gn:latitude":13.20089,
+    "gn:longitude":-61.23118,
+    "gn:modification_date":"2025-09-21",
+    "gn:name":"Retreat",
     "gn:population":482,
+    "gn:timezone":"America/St_Vincent",
     "iso:country":"VC",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85680443 (Saint Andrew), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13526723: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13526723"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895060453,
-    "wof:lastmodified":1795735121,
+    "wof:lastmodified":1795933237,
     "wof:name":"Retreat",
     "wof:parent_id":85680443,
     "wof:placetype":"locality",

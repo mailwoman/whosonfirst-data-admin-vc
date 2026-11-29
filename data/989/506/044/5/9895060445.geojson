@@ -9,6 +9,18 @@
     "geom:bbox":"-61.16332,13.28017,-61.16332,13.28017",
     "geom:latitude":13.28017,
     "geom:longitude":-61.16332,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Hollow Acres",
+    "gn:country_code":"VC",
+    "gn:dem":509,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12535769,
+    "gn:latitude":13.28017,
+    "gn:longitude":-61.16332,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Hollow Acres",
+    "gn:timezone":"America/St_Vincent",
     "iso:country":"VC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680433 (Charlotte), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12535769: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12535769"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060445,
-    "wof:lastmodified":1795735121,
+    "wof:lastmodified":1795933237,
     "wof:name":"Hollow Acres",
     "wof:parent_id":85680433,
     "wof:placetype":"locality",
