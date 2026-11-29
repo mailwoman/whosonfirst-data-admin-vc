@@ -9,7 +9,19 @@
     "geom:bbox":"-61.16803,13.14077,-61.16803,13.14077",
     "geom:latitude":13.14077,
     "geom:longitude":-61.16803,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Diamond",
+    "gn:country_code":"VC",
+    "gn:dem":14,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13526719,
+    "gn:latitude":13.14077,
+    "gn:longitude":-61.16803,
+    "gn:modification_date":"2025-09-21",
+    "gn:name":"Diamond",
     "gn:population":1971,
+    "gn:timezone":"America/St_Vincent",
     "iso:country":"VC",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85680451 (Saint George), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13526719: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13526719"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895092565,
-    "wof:lastmodified":1795746166,
+    "wof:lastmodified":1795933237,
     "wof:name":"Diamond",
     "wof:parent_id":85680451,
     "wof:placetype":"locality",

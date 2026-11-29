@@ -9,6 +9,18 @@
     "geom:bbox":"-61.11615,13.29623,-61.11615,13.29623",
     "geom:latitude":13.29623,
     "geom:longitude":-61.11615,
+    "gn:admin1_code":"01",
+    "gn:asciiname":"Langley Park",
+    "gn:country_code":"VC",
+    "gn:dem":-9999,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12535744,
+    "gn:latitude":13.29623,
+    "gn:longitude":-61.11615,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Langley Park",
+    "gn:timezone":"America/St_Vincent",
     "iso:country":"VC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680433 (Charlotte), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12535744: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12535744"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895092559,
-    "wof:lastmodified":1795746166,
+    "wof:lastmodified":1795933237,
     "wof:name":"Langley Park",
     "wof:parent_id":85680433,
     "wof:placetype":"locality",

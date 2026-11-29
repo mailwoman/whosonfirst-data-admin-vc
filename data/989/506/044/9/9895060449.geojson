@@ -9,6 +9,18 @@
     "geom:bbox":"-61.23516,13.29078,-61.23516,13.29078",
     "geom:latitude":13.29078,
     "geom:longitude":-61.23516,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Golden Grove",
+    "gn:country_code":"VC",
+    "gn:dem":102,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12535774,
+    "gn:latitude":13.29078,
+    "gn:longitude":-61.23516,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Golden Grove",
+    "gn:timezone":"America/St_Vincent",
     "iso:country":"VC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680449 (Saint David), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12535774: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12535774"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060449,
-    "wof:lastmodified":1795735121,
+    "wof:lastmodified":1795933237,
     "wof:name":"Golden Grove",
     "wof:parent_id":85680449,
     "wof:placetype":"locality",

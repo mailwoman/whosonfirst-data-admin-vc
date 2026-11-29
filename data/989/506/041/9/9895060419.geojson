@@ -9,6 +9,18 @@
     "geom:bbox":"-61.22901,13.29111,-61.22901,13.29111",
     "geom:latitude":13.29111,
     "geom:longitude":-61.22901,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Craigeburn",
+    "gn:country_code":"VC",
+    "gn:dem":122,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12535720,
+    "gn:latitude":13.29111,
+    "gn:longitude":-61.22901,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Craigeburn",
+    "gn:timezone":"America/St_Vincent",
     "iso:country":"VC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680449 (Saint David), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12535720: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12535720"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060419,
-    "wof:lastmodified":1795735121,
+    "wof:lastmodified":1795933237,
     "wof:name":"Craigeburn",
     "wof:parent_id":85680449,
     "wof:placetype":"locality",

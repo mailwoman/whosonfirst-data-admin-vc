@@ -9,6 +9,18 @@
     "geom:bbox":"-61.2519,13.27217,-61.2519,13.27217",
     "geom:latitude":13.27217,
     "geom:longitude":-61.2519,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Belmont",
+    "gn:country_code":"VC",
+    "gn:dem":167,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12535699,
+    "gn:latitude":13.27217,
+    "gn:longitude":-61.2519,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Belmont",
+    "gn:timezone":"America/St_Vincent",
     "iso:country":"VC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680449 (Saint David), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12535699: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12535699"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060407,
-    "wof:lastmodified":1795735121,
+    "wof:lastmodified":1795933237,
     "wof:name":"Belmont",
     "wof:parent_id":85680449,
     "wof:placetype":"locality",

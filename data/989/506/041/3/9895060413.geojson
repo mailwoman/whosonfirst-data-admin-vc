@@ -9,6 +9,18 @@
     "geom:bbox":"-61.25851,13.27547,-61.25851,13.27547",
     "geom:latitude":13.27547,
     "geom:longitude":-61.25851,
+    "gn:admin1_code":"03",
+    "gn:asciiname":"Coulls HIll",
+    "gn:country_code":"VC",
+    "gn:dem":19,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12535705,
+    "gn:latitude":13.27547,
+    "gn:longitude":-61.25851,
+    "gn:modification_date":"2023-06-16",
+    "gn:name":"Coulls HIll",
+    "gn:timezone":"America/St_Vincent",
     "iso:country":"VC",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85680449 (Saint David), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12535705: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12535705"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895060413,
-    "wof:lastmodified":1795735121,
+    "wof:lastmodified":1795933237,
     "wof:name":"Coulls HIll",
     "wof:parent_id":85680449,
     "wof:placetype":"locality",
